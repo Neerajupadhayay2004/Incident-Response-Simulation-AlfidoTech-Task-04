@@ -1,0 +1,14 @@
+Suspicious IPs:
+185.243.115.84
+45.77.88.190
+
+Malicious File:
+C:\Windows\Temp\malware.exe
+
+Suspicious User:
+hackeradmin
+
+Suspicious Activity:
+Encoded PowerShell Execution
+Antivirus Disabled
+Port 4444 Reverse Shell Connection
